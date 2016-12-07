@@ -27,6 +27,7 @@ That is the really ideological way of looking at the already implemented types. 
 * Animation - Controls the timing of display of lists of images
 * Grid!(T, V) - Template for a grid which rooted objects can be placed in
 * World : Grid!(Area, float) - Controls what areas reference which agents and rooted objects
+* Metaobject - A device for world generation
 * Area - The primary collision detection device for agents and rooted objects and contains the references for the rooted objects
 * Rooted - Rooted to the floor, they don't move
 * Wall : Rooted - A rooted object
